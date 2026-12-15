@@ -1,0 +1,4 @@
+tools/duck-sprites/rast
+tools/duck-sprites/tmp.bin
+tools/duck-sprites/meta.json
+__pycache__/
